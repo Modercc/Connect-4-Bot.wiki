@@ -1,1 +1,1 @@
-Connect-4 bot implementation using alpha-beta pruning algorithm.
+Connect-4 bot implementation using alpha-beta pruning algorithm. The bot is capable of considering 7 moves ahead.
