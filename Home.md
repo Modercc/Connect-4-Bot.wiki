@@ -1,0 +1,1 @@
+Connect-4 bot implementation using alpha-beta pruning algorithm.
